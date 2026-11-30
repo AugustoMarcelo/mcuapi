@@ -6,6 +6,13 @@
     <description>Changes detected in the MCUAPI static dataset.</description>
     <language>en</language>
     <item>
+      <title>MCUAPI dataset update 3ba7ee66bd4aed03</title>
+      <link>https://cdn.jsdelivr.net/gh/AugustoMarcelo/mcuapi@master/data/changelog.json</link>
+      <guid isPermaLink="false">3ba7ee66bd4aed03</guid>
+      <pubDate>Mon, 30 Nov 2026 19:19:46 GMT</pubDate>
+      <description>movies: 0 added, 0 removed, 1 changed; tvshows: 3 added, 0 removed, 1 changed; characters: 0 added, 0 removed, 3 changed; people: 1 added, 0 removed, 0 changed; timeline: 1 added, 0 removed, 0 changed</description>
+    </item>
+    <item>
       <title>MCUAPI dataset update 52a4c39cce9735aa</title>
       <link>https://cdn.jsdelivr.net/gh/AugustoMarcelo/mcuapi@master/data/changelog.json</link>
       <guid isPermaLink="false">52a4c39cce9735aa</guid>

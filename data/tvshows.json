@@ -1822,8 +1822,8 @@
   {
     "id": 53,
     "title": "VisionQuest",
-    "release_date": "2026-10-14",
-    "last_aired_date": null,
+    "release_date": "2026-10-13",
+    "last_aired_date": "2026-11-11",
     "season": 1,
     "number_episodes": 8,
     "overview": "After escaping those who wanted to use him as a weapon, the rebuilt Vision hides from the world and searches for a new purpose. Guided and challenged by the AI personalities within his programming, he is forced back on the run when a bounty is placed on him. His journey brings him together with Thomas Shepherd, a young man who may be his reincarnated son.",
@@ -1991,6 +1991,111 @@
       },
       "post_credit_scenes": {
         "href": "https://mcuapi.up.railway.app/api/v1/post-credit-scenes/tvshow/57"
+      }
+    }
+  },
+  {
+    "id": 58,
+    "title": "X-Men '97",
+    "release_date": "2024-03-20",
+    "last_aired_date": "2024-05-15",
+    "season": 1,
+    "number_episodes": 10,
+    "overview": "A continuation of X-Men: The Animated Series, following the X-Men as they protect a world that fears and hates mutants.",
+    "cover_url": null,
+    "trailer_url": null,
+    "directed_by": null,
+    "phase": null,
+    "saga": null,
+    "chronology": null,
+    "post_credit_scenes": 0,
+    "imdb_id": null,
+    "updated_at": "2026-11-23T21:09:01.983Z",
+    "studio": "Marvel Animation",
+    "continuity": "X-Men: The Animated Series",
+    "multiverse_designation": "Unknown",
+    "is_mcu": false,
+    "type": "tvshow",
+    "timeline_chronology_order": null,
+    "_links": {
+      "self": {
+        "href": "https://mcuapi.up.railway.app/api/v1/tvshows/58"
+      },
+      "characters": {
+        "href": "https://mcuapi.up.railway.app/api/v1/characters/tvshow/58"
+      },
+      "post_credit_scenes": {
+        "href": "https://mcuapi.up.railway.app/api/v1/post-credit-scenes/tvshow/58"
+      }
+    }
+  },
+  {
+    "id": 59,
+    "title": "X-Men '97",
+    "release_date": "2026-07-01",
+    "last_aired_date": "2026-08-12",
+    "season": 2,
+    "number_episodes": 9,
+    "overview": null,
+    "cover_url": null,
+    "trailer_url": null,
+    "directed_by": null,
+    "phase": null,
+    "saga": null,
+    "chronology": null,
+    "post_credit_scenes": 0,
+    "imdb_id": null,
+    "updated_at": "2026-11-23T21:09:05.433Z",
+    "studio": "Marvel Animation",
+    "continuity": "X-Men: The Animated Series",
+    "multiverse_designation": "Unknown",
+    "is_mcu": false,
+    "type": "tvshow",
+    "timeline_chronology_order": null,
+    "_links": {
+      "self": {
+        "href": "https://mcuapi.up.railway.app/api/v1/tvshows/59"
+      },
+      "characters": {
+        "href": "https://mcuapi.up.railway.app/api/v1/characters/tvshow/59"
+      },
+      "post_credit_scenes": {
+        "href": "https://mcuapi.up.railway.app/api/v1/post-credit-scenes/tvshow/59"
+      }
+    }
+  },
+  {
+    "id": 60,
+    "title": "X-Men '97",
+    "release_date": null,
+    "last_aired_date": null,
+    "season": 3,
+    "number_episodes": 0,
+    "overview": "The third season is scheduled for release in 2027.",
+    "cover_url": null,
+    "trailer_url": null,
+    "directed_by": null,
+    "phase": null,
+    "saga": null,
+    "chronology": null,
+    "post_credit_scenes": 0,
+    "imdb_id": null,
+    "updated_at": "2026-11-23T21:09:11.247Z",
+    "studio": "Marvel Animation",
+    "continuity": "X-Men: The Animated Series",
+    "multiverse_designation": "Unknown",
+    "is_mcu": false,
+    "type": "tvshow",
+    "timeline_chronology_order": null,
+    "_links": {
+      "self": {
+        "href": "https://mcuapi.up.railway.app/api/v1/tvshows/60"
+      },
+      "characters": {
+        "href": "https://mcuapi.up.railway.app/api/v1/characters/tvshow/60"
+      },
+      "post_credit_scenes": {
+        "href": "https://mcuapi.up.railway.app/api/v1/post-credit-scenes/tvshow/60"
       }
     }
   }
