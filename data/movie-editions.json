@@ -22,8 +22,8 @@
         "title": "Avengers: Doomsday"
       }
     ],
-    "created_at": "2026-11-23T21:16:27.700Z",
-    "updated_at": "2026-11-23T21:16:27.700Z",
+    "created_at": "2026-11-23T19:25:57.175Z",
+    "updated_at": "2026-11-23T19:25:57.175Z",
     "_links": {
       "self": {
         "href": "https://mcuapi.up.railway.app/api/v1/movie-editions/1"
@@ -36,6 +36,31 @@
           "href": "https://mcuapi.up.railway.app/api/v1/movies/39"
         }
       ]
+    }
+  },
+  {
+    "id": 2,
+    "movie_id": 41,
+    "title": "Spider-Man: [Brand New] Brand New Day",
+    "description": "Extended cut with new scenes.",
+    "releases": [
+      {
+        "id": 3,
+        "channel": "theatrical",
+        "release_date": "2026-12-04"
+      }
+    ],
+    "teased_movies": [],
+    "created_at": "2026-11-23T21:07:42.666Z",
+    "updated_at": "2026-11-23T21:07:42.666Z",
+    "_links": {
+      "self": {
+        "href": "https://mcuapi.up.railway.app/api/v1/movie-editions/2"
+      },
+      "movie": {
+        "href": "https://mcuapi.up.railway.app/api/v1/movies/41"
+      },
+      "teased_movies": []
     }
   }
 ]

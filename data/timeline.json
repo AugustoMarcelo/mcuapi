@@ -1522,5 +1522,44 @@
         }
       }
     ]
+  },
+  {
+    "continuity": "X-Men: The Animated Series",
+    "multiverse_designation": "Unknown",
+    "entries": [
+      {
+        "id": 58,
+        "title": "X-Men '97",
+        "chronology_order": 0,
+        "type": "tvshow",
+        "_links": {
+          "self": {
+            "href": "https://mcuapi.up.railway.app/api/v1/tvshows/58"
+          }
+        }
+      },
+      {
+        "id": 59,
+        "title": "X-Men '97",
+        "chronology_order": 0,
+        "type": "tvshow",
+        "_links": {
+          "self": {
+            "href": "https://mcuapi.up.railway.app/api/v1/tvshows/59"
+          }
+        }
+      },
+      {
+        "id": 60,
+        "title": "X-Men '97",
+        "chronology_order": 0,
+        "type": "tvshow",
+        "_links": {
+          "self": {
+            "href": "https://mcuapi.up.railway.app/api/v1/tvshows/60"
+          }
+        }
+      }
+    ]
   }
 ]

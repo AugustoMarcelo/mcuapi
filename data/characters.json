@@ -1633,14 +1633,14 @@
     "alias": null,
     "description": "Scott Lang's daughter, grown into a brilliant young scientist and her father's partner in heroics.",
     "image_url": "https://image.tmdb.org/t/p/w500/1pBlOmuCdRuLY9LbnzNuPD6Cu67.jpg",
-    "played_by": "Emma Fuhrmann, Kathryn Newton",
+    "played_by": "Abby Ryder Fortson, Emma Fuhrmann, Kathryn Newton",
     "continuity": "MCU",
     "multiverse_designation": "Earth-616",
     "variant_of": null,
-    "first_appearance_movie_id": 22,
+    "first_appearance_movie_id": 12,
     "first_appearance_tvshow_id": null,
     "created_at": "2026-07-21T18:12:13.450Z",
-    "updated_at": "2026-07-21T18:28:15.169Z",
+    "updated_at": "2026-11-23T21:08:05.695Z",
     "_links": {
       "self": {
         "href": "https://mcuapi.up.railway.app/api/v1/characters/57"
@@ -1652,7 +1652,7 @@
         "href": "https://mcuapi.up.railway.app/api/v1/characters/57/tvshows"
       },
       "first_appearance_movie": {
-        "href": "https://mcuapi.up.railway.app/api/v1/movies/22"
+        "href": "https://mcuapi.up.railway.app/api/v1/movies/12"
       }
     }
   },
@@ -3015,10 +3015,10 @@
     "continuity": "MCU",
     "multiverse_designation": "Unknown",
     "variant_of": null,
-    "first_appearance_movie_id": 39,
+    "first_appearance_movie_id": 38,
     "first_appearance_tvshow_id": null,
     "created_at": "2026-07-21T18:12:19.399Z",
-    "updated_at": "2026-08-10T12:36:56.648Z",
+    "updated_at": "2026-11-23T21:08:25.449Z",
     "_links": {
       "self": {
         "href": "https://mcuapi.up.railway.app/api/v1/characters/107"
@@ -3030,7 +3030,7 @@
         "href": "https://mcuapi.up.railway.app/api/v1/characters/107/tvshows"
       },
       "first_appearance_movie": {
-        "href": "https://mcuapi.up.railway.app/api/v1/movies/39"
+        "href": "https://mcuapi.up.railway.app/api/v1/movies/38"
       }
     }
   },
@@ -11010,7 +11010,7 @@
     "id": 385,
     "name": "Namora",
     "alias": null,
-    "description": null,
+    "description": "A fierce Talokanil warrior and a member of Namor's people.",
     "image_url": null,
     "played_by": "Mabel Cadena",
     "continuity": "MCU",
@@ -11019,7 +11019,7 @@
     "first_appearance_movie_id": 30,
     "first_appearance_tvshow_id": null,
     "created_at": "2026-11-17T18:17:33.343Z",
-    "updated_at": "2026-11-17T18:17:33.343Z",
+    "updated_at": "2026-11-23T21:08:28.320Z",
     "_links": {
       "self": {
         "href": "https://mcuapi.up.railway.app/api/v1/characters/385"

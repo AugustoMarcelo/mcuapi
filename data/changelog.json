@@ -2,6 +2,399 @@
   "version": 1,
   "entries": [
     {
+      "generated_at": "2026-11-30T19:19:46.120Z",
+      "from": {
+        "generated_at": "2026-11-23T19:20:00.000Z",
+        "content_hash": "a5c33b89d6dcf6fc",
+        "source": "https://mcuapi.up.railway.app/api/v1",
+        "counts": {
+          "movies": 75,
+          "tvshows": 57,
+          "characters": 377,
+          "people": 377,
+          "post_credit_scenes": 89,
+          "movie_editions": 1,
+          "timeline_branches": 12,
+          "timeline_entries": 132
+        },
+        "files": [
+          {
+            "file": "movies.json",
+            "bytes": 106486
+          },
+          {
+            "file": "tvshows.json",
+            "bytes": 71524
+          },
+          {
+            "file": "characters.json",
+            "bytes": 372238
+          },
+          {
+            "file": "people.json",
+            "bytes": 175055
+          },
+          {
+            "file": "post-credit-scenes.json",
+            "bytes": 59401
+          },
+          {
+            "file": "movie-editions.json",
+            "bytes": 959
+          },
+          {
+            "file": "timeline.json",
+            "bytes": 35729
+          }
+        ],
+        "notes": [
+          "Static mirror of the MCUAPI dataset, served via jsDelivr.",
+          "Use it as a fallback when the live API is unreachable, or to avoid rate limits for bulk reads.",
+          "Record shapes are identical to the API, including _links — but those hrefs point at the live API, which may itself be down.",
+          "Regenerated on a schedule; check generated_at for freshness."
+        ]
+      },
+      "to": {
+        "generated_at": "2026-11-30T19:19:46.120Z",
+        "content_hash": "3ba7ee66bd4aed03",
+        "source": "https://mcuapi.up.railway.app/api/v1",
+        "counts": {
+          "movies": 75,
+          "tvshows": 60,
+          "characters": 377,
+          "people": 378,
+          "post_credit_scenes": 89,
+          "movie_editions": 2,
+          "timeline_branches": 13,
+          "timeline_entries": 135
+        },
+        "files": [
+          {
+            "file": "movies.json",
+            "bytes": 106501
+          },
+          {
+            "file": "tvshows.json",
+            "bytes": 74568
+          },
+          {
+            "file": "characters.json",
+            "bytes": 372314
+          },
+          {
+            "file": "people.json",
+            "bytes": 175525
+          },
+          {
+            "file": "post-credit-scenes.json",
+            "bytes": 59401
+          },
+          {
+            "file": "movie-editions.json",
+            "bytes": 1588
+          },
+          {
+            "file": "timeline.json",
+            "bytes": 36611
+          }
+        ],
+        "notes": [
+          "Static mirror of the MCUAPI dataset, served via jsDelivr.",
+          "Use it as a fallback when the live API is unreachable, or to avoid rate limits for bulk reads.",
+          "Record shapes are identical to the API, including _links — but those hrefs point at the live API, which may itself be down.",
+          "Regenerated on a schedule; check generated_at for freshness."
+        ]
+      },
+      "changes": {
+        "movies": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            {
+              "id": "39",
+              "label": "Avengers: Doomsday",
+              "fields": {
+                "trailer_url": {
+                  "previous": "https://youtu.be/irVNGjRFZGk",
+                  "current": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+                },
+                "updated_at": {
+                  "previous": "2026-08-15T19:35:53.181Z",
+                  "current": "2026-11-23T16:47:11.725Z"
+                }
+              }
+            }
+          ]
+        },
+        "tvshows": {
+          "added": [
+            {
+              "id": "58",
+              "label": "X-Men '97",
+              "record": {
+                "id": 58,
+                "title": "X-Men '97",
+                "release_date": "2024-03-20",
+                "last_aired_date": "2024-05-15",
+                "season": 1,
+                "number_episodes": 10,
+                "overview": "A continuation of X-Men: The Animated Series, following the X-Men as they protect a world that fears and hates mutants.",
+                "cover_url": null,
+                "trailer_url": null,
+                "directed_by": null,
+                "phase": null,
+                "saga": null,
+                "chronology": null,
+                "post_credit_scenes": 0,
+                "imdb_id": null,
+                "updated_at": "2026-11-23T21:09:01.983Z",
+                "studio": "Marvel Animation",
+                "continuity": "X-Men: The Animated Series",
+                "multiverse_designation": "Unknown",
+                "is_mcu": false,
+                "type": "tvshow",
+                "timeline_chronology_order": null,
+                "_links": {
+                  "self": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/tvshows/58"
+                  },
+                  "characters": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/characters/tvshow/58"
+                  },
+                  "post_credit_scenes": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/post-credit-scenes/tvshow/58"
+                  }
+                }
+              }
+            },
+            {
+              "id": "59",
+              "label": "X-Men '97",
+              "record": {
+                "id": 59,
+                "title": "X-Men '97",
+                "release_date": "2026-07-01",
+                "last_aired_date": "2026-08-12",
+                "season": 2,
+                "number_episodes": 9,
+                "overview": null,
+                "cover_url": null,
+                "trailer_url": null,
+                "directed_by": null,
+                "phase": null,
+                "saga": null,
+                "chronology": null,
+                "post_credit_scenes": 0,
+                "imdb_id": null,
+                "updated_at": "2026-11-23T21:09:05.433Z",
+                "studio": "Marvel Animation",
+                "continuity": "X-Men: The Animated Series",
+                "multiverse_designation": "Unknown",
+                "is_mcu": false,
+                "type": "tvshow",
+                "timeline_chronology_order": null,
+                "_links": {
+                  "self": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/tvshows/59"
+                  },
+                  "characters": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/characters/tvshow/59"
+                  },
+                  "post_credit_scenes": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/post-credit-scenes/tvshow/59"
+                  }
+                }
+              }
+            },
+            {
+              "id": "60",
+              "label": "X-Men '97",
+              "record": {
+                "id": 60,
+                "title": "X-Men '97",
+                "release_date": null,
+                "last_aired_date": null,
+                "season": 3,
+                "number_episodes": 0,
+                "overview": "The third season is scheduled for release in 2027.",
+                "cover_url": null,
+                "trailer_url": null,
+                "directed_by": null,
+                "phase": null,
+                "saga": null,
+                "chronology": null,
+                "post_credit_scenes": 0,
+                "imdb_id": null,
+                "updated_at": "2026-11-23T21:09:11.247Z",
+                "studio": "Marvel Animation",
+                "continuity": "X-Men: The Animated Series",
+                "multiverse_designation": "Unknown",
+                "is_mcu": false,
+                "type": "tvshow",
+                "timeline_chronology_order": null,
+                "_links": {
+                  "self": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/tvshows/60"
+                  },
+                  "characters": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/characters/tvshow/60"
+                  },
+                  "post_credit_scenes": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/post-credit-scenes/tvshow/60"
+                  }
+                }
+              }
+            }
+          ],
+          "removed": [],
+          "changed": [
+            {
+              "id": "53",
+              "label": "VisionQuest",
+              "fields": {
+                "last_aired_date": {
+                  "previous": null,
+                  "current": "2026-11-11"
+                },
+                "release_date": {
+                  "previous": "2026-10-14",
+                  "current": "2026-10-13"
+                }
+              }
+            }
+          ]
+        },
+        "characters": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            {
+              "id": "57",
+              "label": "Cassandra Lang",
+              "fields": {
+                "first_appearance_movie_id": {
+                  "previous": 22,
+                  "current": 12
+                },
+                "played_by": {
+                  "previous": "Emma Fuhrmann, Kathryn Newton",
+                  "current": "Abby Ryder Fortson, Emma Fuhrmann, Kathryn Newton"
+                },
+                "updated_at": {
+                  "previous": "2026-07-21T18:28:15.169Z",
+                  "current": "2026-11-23T21:08:05.695Z"
+                }
+              }
+            },
+            {
+              "id": "107",
+              "label": "Victor Von Doom",
+              "fields": {
+                "first_appearance_movie_id": {
+                  "previous": 39,
+                  "current": 38
+                },
+                "updated_at": {
+                  "previous": "2026-08-10T12:36:56.648Z",
+                  "current": "2026-11-23T21:08:25.449Z"
+                }
+              }
+            },
+            {
+              "id": "385",
+              "label": "Namora",
+              "fields": {
+                "description": {
+                  "previous": null,
+                  "current": "A fierce Talokanil warrior and a member of Namor's people."
+                },
+                "updated_at": {
+                  "previous": "2026-11-17T18:17:33.343Z",
+                  "current": "2026-11-23T21:08:28.320Z"
+                }
+              }
+            }
+          ]
+        },
+        "people": {
+          "added": [
+            {
+              "id": "380",
+              "label": "Abby Ryder Fortson",
+              "record": {
+                "id": 380,
+                "name": "Abby Ryder Fortson",
+                "created_at": "2026-11-23T21:08:07.564Z",
+                "updated_at": "2026-11-23T21:08:07.564Z",
+                "_links": {
+                  "self": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/people/380"
+                  },
+                  "characters": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/people/380/characters"
+                  },
+                  "titles": {
+                    "href": "https://mcuapi.up.railway.app/api/v1/people/380/titles"
+                  }
+                }
+              }
+            }
+          ],
+          "removed": [],
+          "changed": []
+        },
+        "timeline": {
+          "added": [
+            {
+              "id": "X-Men: The Animated Series:Unknown",
+              "label": "X-Men: The Animated Series",
+              "record": {
+                "continuity": "X-Men: The Animated Series",
+                "multiverse_designation": "Unknown",
+                "entries": [
+                  {
+                    "id": 58,
+                    "title": "X-Men '97",
+                    "chronology_order": 0,
+                    "type": "tvshow",
+                    "_links": {
+                      "self": {
+                        "href": "https://mcuapi.up.railway.app/api/v1/tvshows/58"
+                      }
+                    }
+                  },
+                  {
+                    "id": 59,
+                    "title": "X-Men '97",
+                    "chronology_order": 0,
+                    "type": "tvshow",
+                    "_links": {
+                      "self": {
+                        "href": "https://mcuapi.up.railway.app/api/v1/tvshows/59"
+                      }
+                    }
+                  },
+                  {
+                    "id": 60,
+                    "title": "X-Men '97",
+                    "chronology_order": 0,
+                    "type": "tvshow",
+                    "_links": {
+                      "self": {
+                        "href": "https://mcuapi.up.railway.app/api/v1/tvshows/60"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "removed": [],
+          "changed": []
+        }
+      }
+    },
+    {
       "generated_at": "2026-11-23T18:15:36.391Z",
       "from": {
         "generated_at": "2026-09-07T12:38:32.996Z",
