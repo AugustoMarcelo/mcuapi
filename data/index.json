@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-11-23T19:20:00.000Z",
-  "content_hash": "a5c33b89d6dcf6fc",
+  "generated_at": "2026-12-07T19:42:20.637Z",
+  "content_hash": "3ba7ee66bd4aed03",
   "source": "https://mcuapi.up.railway.app/api/v1",
   "counts": {
     "movies": 75,
-    "tvshows": 57,
+    "tvshows": 60,
     "characters": 377,
-    "people": 377,
+    "people": 378,
     "post_credit_scenes": 89,
-    "movie_editions": 1,
-    "timeline_branches": 12,
-    "timeline_entries": 132
+    "movie_editions": 2,
+    "timeline_branches": 13,
+    "timeline_entries": 135
   },
   "files": [
     {
       "file": "movies.json",
-      "bytes": 106486
+      "bytes": 106501
     },
     {
       "file": "tvshows.json",
-      "bytes": 71524
+      "bytes": 74568
     },
     {
       "file": "characters.json",
-      "bytes": 372238
+      "bytes": 372314
     },
     {
       "file": "people.json",
-      "bytes": 175055
+      "bytes": 175525
     },
     {
       "file": "post-credit-scenes.json",
@@ -35,11 +35,11 @@
     },
     {
       "file": "movie-editions.json",
-      "bytes": 959
+      "bytes": 1588
     },
     {
       "file": "timeline.json",
-      "bytes": 35729
+      "bytes": 36611
     }
   ],
   "notes": [
