@@ -1299,7 +1299,7 @@
     "duration": 0,
     "overview": "Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios' Avengers: Doomsday. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything they've ever encountered. This epic film will lay the foundation for the future of the Marvel Cinematic Universe.",
     "cover_url": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_crd_03.webp",
-    "trailer_url": "https://youtu.be/irVNGjRFZGk",
+    "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
     "directed_by": "Joe Russo, Anthony Russo",
     "phase": 6,
     "saga": "Multiverse Saga",
@@ -1312,7 +1312,7 @@
     "is_mcu": true,
     "type": "movie",
     "timeline_chronology_order": 95,
-    "updated_at": "2026-08-15T19:35:53.181Z",
+    "updated_at": "2026-11-23T16:47:11.725Z",
     "_links": {
       "self": {
         "href": "https://mcuapi.up.railway.app/api/v1/movies/39"
